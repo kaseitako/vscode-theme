@@ -9,25 +9,25 @@ AI で生成し、手元で調整しながら育てる個人用の VS Code テ�
 
 ## セットアップ
 
-初回のみ依存パッケージをインストールします。
+Node.js の LTS 版（22 または 24）と npm を用意し、初回は依存パッケージをインストールします。
 
 ```powershell
-npm install
+npm ci
 ```
 
-VSIX パッケージを作成します。
-
-```powershell
-npm run package
-```
-
-作成した VSIX をローカルの VS Code にインストールします。
+手元の VS Code にインストールするには、ターミナルで `code` コマンドが使える状態で次を実行します。テーマの検証と VSIX の作成に成功すると、今回作成した `vscode-theme.vsix` がインストールされます。
 
 ```powershell
 npm run install:local
 ```
 
 インストール後、VS Code で `Preferences: Color Theme` を開き、`Kaseitako` のテーマを選択します。
+
+VSIX ファイルだけが必要な場合は次を実行します。検証後に `vscode-theme-<バージョン>.vsix` が作成されます。
+
+```powershell
+npm run package
+```
 
 ## デバッグで確認する
 
@@ -39,10 +39,11 @@ npm run install:local
 
 ## テーマを追加する
 
-1. `themes/` にテーマ JSON ファイルを追加します。
-2. `package.json` の `contributes.themes` にテーマを登録します。
-3. F5 で Extension Development Host を起動し、`Preferences: Color Theme` から追加したテーマを選んで確認します。
-4. 普段使いする場合は `npm run install:local` を実行して VS Code にインストールします。
+1. `themes/` にテーマ名を小文字のハイフン区切りにした `<テーマ名>-color-theme.json` を追加します。
+2. `package.json` の `contributes.themes` に登録します。`label` は JSON の `name` と揃え、`uiTheme` はダークなら `vs-dark`、ライトなら `vs` を指定します。
+3. `npm test` で登録漏れ、名前やパスのずれ、色の形式、TextMate スコープの重複を確認します。
+4. F5 で Extension Development Host を起動し、`Preferences: Color Theme` から追加したテーマを選んで確認します。
+5. 普段使いする場合は `npm run install:local` を実行して VS Code にインストールします。
 
 ## Codex でスクリーンショット証跡を取る
 
@@ -65,8 +66,8 @@ Codex にテーマの見た目確認を依頼するときは、`prompts/capture-
 │   └── capture-theme-screenshots.md
 ├── .vscode/
 │   └── launch.json
-└── scripts/
-    └── install-local.ps1
+└── test/
+    └── themes.test.mjs
 ```
 
 ## 運用メモ

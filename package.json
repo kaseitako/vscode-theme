@@ -4,6 +4,13 @@
   "description": "Personal VS Code themes generated and refined with AI.",
   "version": "0.0.2",
   "publisher": "kaseitako",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kaseitako/vscode-theme.git"
+  },
+  "files": [
+    "themes/*-color-theme.json"
+  ],
   "engines": {
     "vscode": "^1.90.0"
   },
@@ -168,7 +175,9 @@
     "@vscode/vsce": "^3.2.2"
   },
   "scripts": {
+    "test": "node --test test/themes.test.mjs",
+    "prepackage": "npm test",
     "package": "vsce package",
-    "install:local": "powershell -ExecutionPolicy Bypass -File ./scripts/install-local.ps1"
+    "install:local": "npm run package -- --out vscode-theme.vsix && code --install-extension ./vscode-theme.vsix --force"
   }
 }
