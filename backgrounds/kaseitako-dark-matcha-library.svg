@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 800">
+  <title>Matcha Library</title>
+  <defs>
+    <linearGradient id="garden" x2=".3" y2="1">
+      <stop stop-color="#ebe8a6"/><stop offset=".6" stop-color="#82ae79"/><stop offset="1" stop-color="#264c42"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#d5e888" stop-opacity=".42"/><stop offset="1" stop-color="#b5ce75" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bowl">
+      <stop stop-color="#8bbca4"/><stop offset=".2" stop-color="#c9e7bf"/>
+      <stop offset=".62" stop-color="#709c89"/><stop offset="1" stop-color="#30554b"/>
+    </linearGradient>
+    <linearGradient id="paper">
+      <stop stop-color="#ac8656"/><stop offset=".2" stop-color="#d2b485"/><stop offset="1" stop-color="#8c7654"/>
+    </linearGradient>
+    <clipPath id="arch"><circle cx="895" cy="380" r="196"/></clipPath>
+    <g id="book">
+      <path fill="url(#paper)" d="M14 7H352Q345 32 352 60H14Z"/>
+      <path d="M100 20H346M143 48H348M162 41H330M230 15H334M304 32H347" stroke="#735337" stroke-width="2" opacity=".52"/>
+      <path fill="currentColor" d="M362 0V9H137Q118 35 137 58H362V67H15Q-15 36 15 0Z"/>
+      <path stroke="#ffd886" d="M22 4Q5 33 22 63M29 4Q12 33 29 63M119 4Q99 33 119 63M110 4Q90 33 110 63" fill="none" stroke-width="3"/>
+      <path fill="#ebce8e" d="m65 17 14 15-14 14-14-14Z"/>
+    </g>
+    <g id="leaf">
+      <path d="M0 0Q-37-57 32-97Q58-23 0 0" fill="currentColor"/>
+      <path d="M0 0Q7-52 32-97" stroke="#d4e698" stroke-width="2" fill="none"/>
+    </g>
+    <g id="sprig">
+      <path d="M0 0Q-48-118 35-228" fill="none" stroke="#7e9953" stroke-width="5"/>
+      <use href="#leaf" transform="translate(-13 -62) rotate(-82) scale(.84)" color="#69884a"/>
+      <use href="#leaf" transform="translate(-13 -76) rotate(38)" color="#a9ba63"/>
+      <use href="#leaf" transform="translate(-4 -151) rotate(-55)" color="#83ad62"/>
+      <use href="#leaf" transform="translate(22 -204) rotate(8) scale(.81)" color="#ced678"/>
+      <use href="#leaf" transform="translate(8 -177) rotate(54) scale(.84)" color="#618957"/>
+    </g>
+  </defs>
+  <circle cx="881" cy="396" r="394" fill="url(#halo)"/>
+  <g clip-path="url(#arch)" opacity=".65">
+    <circle cx="895" cy="380" r="196" fill="url(#garden)"/>
+    <circle cx="945" cy="298" r="39" fill="#fff6b0"/>
+    <path d="M682 338Q741 297 846 368T1016 358L1110 376V598H662Z" fill="#729963"/>
+    <path d="M701 380Q837 443 910 380T1125 319V611H701Z" fill="#457464"/>
+    <path d="M682 345Q762 404 825 431Q988 519 1108 419V590H685Z" fill="#23463b"/>
+    <path d="M754 171V586M814 171V586M984 171V586M1044 171V586M680 329H1110M680 425H1110" stroke="#1a3027" stroke-width="9"/>
+    <path d="M660 460H1110M702 293H1110" stroke="#1a3027" stroke-width="4"/>
+  </g>
+  <circle cx="895" cy="380" r="197" fill="none" stroke="#141d18" stroke-width="16"/>
+  <circle cx="895" cy="380" r="209" fill="none" stroke="#c5b16c" stroke-width="3"/>
+  <use href="#sprig" transform="translate(996 566) rotate(28) scale(.9)"/>
+  <use href="#sprig" transform="translate(996 567) rotate(-16) scale(.65)"/>
+  <use href="#sprig" transform="translate(551 700) rotate(-34)"/>
+  <path d="M286 715 1100 658V800H286Z" fill="#101917"/>
+  <g transform="translate(685 643)">
+    <use href="#book" color="#624234"/>
+    <use href="#book" transform="translate(55 -62) scale(.92)" color="#35574b"/>
+    <use href="#book" transform="translate(13 -115) scale(1.09 .8)" color="#835032"/>
+    <path d="M315-84 341-84 324 31 314 16 294 28Z" fill="#a33d2c"/>
+    <path stroke="#ecc85e" stroke-width="2" d="m335-84-16 85" fill="none"/>
+  </g>
+  <ellipse cx="673" cy="730" rx="209" ry="35" fill="#0a130e"/>
+  <ellipse cx="668" cy="711" rx="186" ry="30" fill="#b68346"/>
+  <ellipse cx="668" cy="704" rx="186" ry="26" fill="#72442b" stroke="#f2c371" stroke-width="3"/>
+  <path fill="#447065" d="M613 675H724V702Q668 724 613 702Z"/>
+  <path d="M542 584Q548 678 618 692Q668 702 718 692Q786 679 794 584Z" fill="url(#bowl)"/>
+  <path d="M549 605Q670 661 787 605M561 630Q671 690 774 630" fill="none" stroke="#23564a" stroke-width="4"/>
+  <ellipse cx="668" cy="584" rx="126" ry="31" fill="#9eb49d" stroke="#f6f0bd" stroke-width="5"/>
+  <ellipse cx="668" cy="590" rx="112" ry="23" fill="#7ea734"/>
+  <path d="M580 594Q599 571 708 583Q618 584 580 594" fill="#deef72"/>
+  <g fill="none" stroke="#edf7cf" stroke-linecap="round">
+    <path d="M644 559C614 507 713 495 643 422S684 331 677 285" stroke-width="13" opacity=".22"/>
+    <path d="M683 541C777 442 628 425 707 363" stroke-width="5" opacity=".42"/>
+  </g>
+  <g fill="#ffe787">
+    <circle cx="616" cy="359" r="3"/><circle cx="571" cy="408" r="5"/><circle cx="654" cy="252" r="2"/>
+    <circle cx="910" cy="148" r="3"/><circle cx="761" cy="182" r="2"/><circle cx="812" cy="92" r="3"/>
+  </g>
+</svg>
