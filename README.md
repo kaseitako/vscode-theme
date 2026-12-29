@@ -1,8 +1,36 @@
 # Kaseitako VS Code Theme
 
-AI で生成し、手元で調整しながら育てる個人用の VS Code テーマ集です。28 種類の配色を収録しています。
+33 種類の配色を収録した個人用の VS Code テーマ集です。5 テーマに天体写真、4 テーマにイラストを同梱しています。
 
-このうち 4 テーマには、エディター用のイラストを同梱しています。背景を一度有効にすると、いつものカラーテーマ選択で絵も一緒に切り替わります。ほかのテーマを選ぶと絵は消えます。
+[背景を有効にすると](#テーマに合わせて背景を表示する任意)、いつものカラーテーマ選択で背景も一緒に切り替わります。ほかのテーマを選ぶと画像は消えます。配色だけでも使えます。
+
+## 天体写真のテーマ
+
+### Kaseitako Dark Cat Paw Nebula
+
+さそり座にある猫の手星雲（NGC 6334）の赤い光を右下に配置しました。深い赤紫の地に、キーワードは珊瑚色、関数は琥珀色で表示します。
+
+![猫の手星雲を背景にした TypeScript エディター](docs/kaseitako-dark-cat-paw-nebula.png)
+
+| Kaseitako Dark Rosette Nebula | Kaseitako Dark Helix Nebula |
+| --- | --- |
+| ![ばら星雲の青緑と金色](docs/kaseitako-dark-rosette-nebula.png) | ![らせん星雲の青紫とピンク](docs/kaseitako-dark-helix-nebula.png) |
+| **Kaseitako Dark Trifid Nebula** | **Kaseitako Dark Southern Pinwheel Galaxy** |
+| ![三裂星雲の青とローズピンク](docs/kaseitako-dark-trifid-nebula.png) | ![南の回転花火銀河の銀白色と淡い青](docs/kaseitako-dark-southern-pinwheel-galaxy.png) |
+
+### 写真の出典と利用条件
+
+5 枚とも Dylan O’Donnell 氏が撮影した実写です。各作品に「Public Domain」の表示があり、[撮影者の利用条件](https://deography.com/yes-its-free/)に [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.ja) が明記されています。CC0 の対象は以下の写真です。
+
+| 天体 | 撮影者の作品ページ |
+| --- | --- |
+| 猫の手星雲（NGC 6334） | [Cats Paw Nebula, NGC 6334](https://deography.com/cats-paw-nebula-ngc-6334/) |
+| ばら星雲（NGC 2237） | [Rosette Nebula](https://deography.com/rosette-nebula-test-with-petzval-quintuplet/) |
+| らせん星雲（NGC 7293） | [Helix Nebula](https://deography.com/helix-nebula-ill-be-watching-you/) |
+| 三裂星雲（M20） | [M20 Trifid Nebula](https://deography.com/m20-trifid-nebula-2/) |
+| 南の回転花火銀河（M83） | [M83 – Southern Pinwheel Galaxy](https://deography.com/m83-southern-pinwheel-galaxy/) |
+
+## イラストのテーマ
 
 | Kaseitako Dark Aurora Observatory | Kaseitako Dark Matcha Library |
 | --- | --- |
@@ -32,14 +60,16 @@ AI で生成し、手元で調整しながら育てる個人用の VS Code テ�
 >
 > 検証時には VS Code の整合性チェックで「インストールが破損している」という警告が出ました。警告は抑止しません。普段使いの環境への影響を避けたい場合は、[ポータブル版](https://code.visualstudio.com/docs/editor/portable)など別のインストール先で試してください。
 
-### 有効化
+### 有効化・更新
+
+0.0.4 から更新する場合も、新しい VSIX をインストールした後に以下の手順で画像を更新してください。古い背景を先に解除する必要はありません。
 
 1. コマンドパレット（`Ctrl+Shift+P` または `Cmd+Shift+P`）で `Kaseitako: テーマ背景を有効化・更新` を実行します。
 2. 変更先と注意事項を確認し、同意する場合は「背景を有効化・更新」を選びます。
 3. 作業を保存し、VS Code を完全に終了して開き直します。ウィンドウの再読み込みだけでは以前の CSS が残る場合があります。
-4. 上の 4 テーマのどれかを選び、テキストファイルを開きます。以降、テーマを切り替えるたびに再起動する必要はありません。
+4. 上の 9 テーマのどれかを選び、テキストファイルを開きます。以降、テーマを切り替えるたびに再起動する必要はありません。
 
-背景はテキストエディターの右下に表示します。画像は端末内で読み込むため、外部サービスや追加の拡張機能は不要です。テーマのプレビューにも連動し、`settings.json` は書き換えません。
+背景はテキストエディターの右下に表示します。天体写真は分割時にも各エディターの幅に合わせて縮小します。画像は端末内で読み込むため、外部サービスや追加の拡張機能は不要です。テーマのプレビューにも連動し、`settings.json` は書き換えません。
 
 ### 解除・更新
 

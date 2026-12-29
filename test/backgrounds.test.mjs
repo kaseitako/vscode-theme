@@ -17,7 +17,11 @@ test('each image is embedded only under its registered VS Code theme class', asy
   const { contributes } = JSON.parse(await readFile('package.json', 'utf8'));
   const files = (await readdir('backgrounds')).filter(file => !file.startsWith('.'));
   const slugs = files.map(file => path.parse(file).name);
-  for (const slug of ['dark-aurora-observatory', 'dark-matcha-library', 'light-milky-galaxy', 'light-nerikiri-sakura']) {
+  for (const slug of [
+    'dark-aurora-observatory', 'dark-matcha-library', 'light-milky-galaxy', 'light-nerikiri-sakura',
+    'dark-cat-paw-nebula', 'dark-rosette-nebula', 'dark-helix-nebula', 'dark-trifid-nebula',
+    'dark-southern-pinwheel-galaxy'
+  ]) {
     assert.ok(slugs.includes('kaseitako-' + slug), slug);
   }
 
@@ -34,6 +38,10 @@ test('each image is embedded only under its registered VS Code theme class', asy
     if (ext === '.svg') {
       assert.match(image.toString(), /^<svg\b/);
       assert.doesNotMatch(image.toString(), /<script\b|href="(?!#)/i);
+    } else if (ext === '.jpg' || ext === '.jpeg') {
+      assert.match(rule, /data:image\/jpeg;base64,/);
+      assert.equal(image.readUInt16BE(0), 0xffd8, file);
+      assert.equal(image.readUInt16BE(image.length - 2), 0xffd9, file);
     }
   }
   assert.equal(css.match(/\.monaco-workbench\./g).length, files.length * 2);

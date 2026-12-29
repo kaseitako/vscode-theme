@@ -2,7 +2,7 @@
   "name": "vscode-theme",
   "displayName": "Kaseitako VS Code Theme",
   "description": "Personal color themes with optional matching editor backgrounds.",
-  "version": "0.0.4",
+  "version": "0.0.5",
   "publisher": "kaseitako",
   "repository": {
     "type": "git",
@@ -170,6 +170,36 @@
         "label": "Kaseitako Light Blueberry Cheesecake",
         "uiTheme": "vs",
         "path": "./themes/kaseitako-light-blueberry-cheesecake-color-theme.json"
+      },
+      {
+        "id": "Kaseitako Dark Cat Paw Nebula",
+        "label": "Kaseitako Dark Cat Paw Nebula",
+        "uiTheme": "vs-dark",
+        "path": "./themes/kaseitako-dark-cat-paw-nebula-color-theme.json"
+      },
+      {
+        "id": "Kaseitako Dark Rosette Nebula",
+        "label": "Kaseitako Dark Rosette Nebula",
+        "uiTheme": "vs-dark",
+        "path": "./themes/kaseitako-dark-rosette-nebula-color-theme.json"
+      },
+      {
+        "id": "Kaseitako Dark Helix Nebula",
+        "label": "Kaseitako Dark Helix Nebula",
+        "uiTheme": "vs-dark",
+        "path": "./themes/kaseitako-dark-helix-nebula-color-theme.json"
+      },
+      {
+        "id": "Kaseitako Dark Trifid Nebula",
+        "label": "Kaseitako Dark Trifid Nebula",
+        "uiTheme": "vs-dark",
+        "path": "./themes/kaseitako-dark-trifid-nebula-color-theme.json"
+      },
+      {
+        "id": "Kaseitako Dark Southern Pinwheel Galaxy",
+        "label": "Kaseitako Dark Southern Pinwheel Galaxy",
+        "uiTheme": "vs-dark",
+        "path": "./themes/kaseitako-dark-southern-pinwheel-galaxy-color-theme.json"
       }
     ],
     "commands": [
