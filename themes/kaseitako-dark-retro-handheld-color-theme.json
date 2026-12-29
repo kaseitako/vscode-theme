@@ -158,7 +158,6 @@
     {
       "scope": [
         "entity.name.type",
-        "support.type",
         "entity.name.class",
         "entity.name.struct",
         "entity.name.interface"
@@ -251,8 +250,8 @@
         "invalid.illegal"
       ],
       "settings": {
-        "foreground": "#222A24",
-        "background": "#D58B8B"
+        "foreground": "#D58B8B",
+        "fontStyle": "underline"
       }
     }
   ],
