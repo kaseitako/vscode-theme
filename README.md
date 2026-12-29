@@ -1,11 +1,20 @@
 # Kaseitako VS Code Theme
 
-<img width="695" height="515" alt="image" src="https://github.com/user-attachments/assets/a51c330a-7d71-472a-891f-cc0f00f34467" />
-
-
 AI で生成し、手元で調整しながら育てる個人用の VS Code テーマ集です。
 
-このリポジトリは VS Code のテーマ拡張機能として構成しています。複数のテーマを `themes/` に追加し、`package.json` の `contributes.themes` に登録することで、VS Code の `Preferences: Color Theme` から切り替えられるようになります。
+<img width="695" height="515" alt="淡い紫のライトテーマで package.json を開いた画面" src="https://github.com/user-attachments/assets/a51c330a-7d71-472a-891f-cc0f00f34467" />
+
+## Frosted Glass
+
+`Preferences: Color Theme` で `Frosted Glass` を検索すると、ダークとライトを切り替えて試せます。
+
+| Kaseitako Dark Frosted Glass | Kaseitako Light Frosted Glass |
+| --- | --- |
+| ![深い紺にミントを合わせたダーク版](docs/kaseitako-dark-frosted-glass.png) | ![淡い水色に青緑を合わせたライト版](docs/kaseitako-light-frosted-glass.png) |
+
+タブや選択範囲、入力欄、補完候補に半透明の色を重ね、細い縁取りで曇りガラスの質感を表現しています。コードの背景は読みやすさを優先して不透明にしています。
+
+VS Code の標準テーマ機能だけで使えるため、追加の拡張機能や CSS の変更は不要です。ウィンドウ越しにデスクトップを透かしたり、背景をぼかしたりする機能はありません。
 
 ## セットアップ
 
@@ -45,6 +54,8 @@ npm run package
 4. F5 で Extension Development Host を起動し、`Preferences: Color Theme` から追加したテーマを選んで確認します。
 5. 普段使いする場合は `npm run install:local` を実行して VS Code にインストールします。
 
+Frosted Glass では、通常の背景に加え、現在行、選択範囲、検索一致、書き込み箇所のハイライトをそれぞれ重ねた背景でも、構文色とのコントラスト比が 4.5:1 以上かをテストします。
+
 ## Codex でスクリーンショット証跡を取る
 
 Codex にテーマの見た目確認を依頼するときは、`prompts/capture-theme-screenshots.md` の内容を参考にします。
@@ -62,12 +73,14 @@ Codex にテーマの見た目確認を依頼するときは、`prompts/capture-
 ├── package.json
 ├── themes/
 │   └── *-color-theme.json
+├── docs/
+│   └── *.png
 ├── prompts/
 │   └── capture-theme-screenshots.md
 ├── .vscode/
 │   └── launch.json
 └── test/
-    └── themes.test.mjs
+    └── *.test.mjs
 ```
 
 ## 運用メモ

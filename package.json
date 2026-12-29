@@ -2,7 +2,7 @@
   "name": "vscode-theme",
   "displayName": "Kaseitako VS Code Theme",
   "description": "Personal VS Code themes generated and refined with AI.",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "publisher": "kaseitako",
   "repository": {
     "type": "git",
@@ -168,6 +168,18 @@
         "label": "Kaseitako Light Blueberry Cheesecake",
         "uiTheme": "vs",
         "path": "./themes/kaseitako-light-blueberry-cheesecake-color-theme.json"
+      },
+      {
+        "id": "Kaseitako Dark Frosted Glass",
+        "label": "Kaseitako Dark Frosted Glass",
+        "uiTheme": "vs-dark",
+        "path": "./themes/kaseitako-dark-frosted-glass-color-theme.json"
+      },
+      {
+        "id": "Kaseitako Light Frosted Glass",
+        "label": "Kaseitako Light Frosted Glass",
+        "uiTheme": "vs",
+        "path": "./themes/kaseitako-light-frosted-glass-color-theme.json"
       }
     ]
   },
@@ -175,7 +187,7 @@
     "@vscode/vsce": "^3.2.2"
   },
   "scripts": {
-    "test": "node --test test/themes.test.mjs",
+    "test": "node --test",
     "prepackage": "npm test",
     "package": "vsce package",
     "install:local": "npm run package -- --out vscode-theme.vsix && code --install-extension ./vscode-theme.vsix --force"
